@@ -1,66 +1,18 @@
-## Foundry
+# Chainlink Crowdfunding Smart Contract
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+A pledge-based crowdfunding smart contract built in Solidity, using Chainlink price feeds to convert ETH contributions into USD-denominated funding goals. Deployed and verified on Sepolia testnet.
 
-Foundry consists of:
+# How It Works
+	•	Anyone can create a campaign with a USD goal and a deadline.
+	•	Contributors fund campaigns in ETH.
+	•	After the deadline, if the goal was met (checked via Chainlink’s live ETH/USD price), the creator withdraws the funds.
+	•	If the goal was not met, contributors individually claim a full refund.
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+ # Live Deployment
+	•	Network: Sepolia Testnet
 
-## Documentation
-
-https://book.getfoundry.sh/
-
-## Usage
-
-### Build
-
-```shell
-$ forge build
-```
-
-### Test
-
-```shell
-$ forge test
-```
-
-### Format
-
-```shell
-$ forge fmt
-```
-
-### Gas Snapshots
-
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
+ # Tech Stack
+	•	Solidity 
+	•	Foundry
+	•	Chainlink
+	•	OpenZeppelin
