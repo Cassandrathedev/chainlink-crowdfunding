@@ -19,23 +19,7 @@ contract MockV3Aggregator {
         s_updatedAt = updatedAt;
     }
 
-    function latestRoundData()
-        external
-        view
-        returns (
-            uint80,
-            int256,
-            uint256,
-            uint256,
-            uint80
-        )
-    {
-        return (
-            0,
-            s_answer,
-            0,
-            s_updatedAt,
-            0
-        );
+    function latestRoundData() external view returns (uint80, int256, uint256, uint256, uint80) {
+        return (0, s_answer, 0, s_updatedAt, 0);
     }
 }
