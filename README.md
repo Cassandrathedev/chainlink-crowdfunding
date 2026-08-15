@@ -1,4 +1,5 @@
-** Chainlink Crowdfunding Smart Contract **
+*Chainlink Crowdfunding Smart Contract*
+
 A pledge-based crowdfunding smart contract built in Solidity, using Chainlink price feeds to convert ETH contributions into USD-denominated funding goals. Deployed and verified on Sepolia testnet.
 
 How It Works
